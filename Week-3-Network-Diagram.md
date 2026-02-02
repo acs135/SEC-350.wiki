@@ -1,1 +1,1 @@
-![image](images/w3-network-diagram.jpg)
+[[images/w3-network-diagram.jpg]]
