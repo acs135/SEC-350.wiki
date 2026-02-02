@@ -91,7 +91,7 @@ Disable the traditional timestamp template:
 
 Restart rsyslog:
 
-    sudo systemctl restart rsyslog
+	sudo systemctl restart rsyslog
 
 After this change, Rocky Linux logs will include timezone-aware, year-inclusive timestamps.
 
