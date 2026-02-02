@@ -1,5 +1,5 @@
 # Week 1
-[[Configure-Syslog-Forwarding-to-log01]]
-[[VyOS-Tech-Journal-Entry]]
+## [[Configure-Syslog-Forwarding-to-log01]]
+## [[VyOS-Tech-Journal-Entry]]
 # Week 2
-[[Time-Settings-and-Timestamp-Fidelity-in-System-Logs]]
+## [[Time-Settings-and-Timestamp-Fidelity-in-System-Logs]]

@@ -29,7 +29,7 @@
               "state": {
                 "file": "_Sidebar.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "_Sidebar"
@@ -200,10 +200,10 @@
   },
   "active": "641b9657e48976a9",
   "lastOpenFiles": [
-    "Home.md",
-    "_Sidebar.md",
     "Time-Settings-and-Timestamp-Fidelity-in-System-Logs.md",
+    "_Sidebar.md",
     "VyOS-Tech-Journal-Entry.md",
+    "Home.md",
     "Configure-Syslog-Forwarding-to-log01.md"
   ]
 }
