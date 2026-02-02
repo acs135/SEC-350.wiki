@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "_Sidebar"
             }
+          },
+          {
+            "id": "d4fa08dd0d417408",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Secure Access, and Centralized Logging Configuration.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Secure Access, and Centralized Logging Configuration"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Secure Access, and Centralized Logging Configuration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for _Sidebar"
+              "title": "Backlinks for Secure Access, and Centralized Logging Configuration"
             }
           },
           {
@@ -113,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Secure Access, and Centralized Logging Configuration.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from _Sidebar"
+              "title": "Outgoing links from Secure Access, and Centralized Logging Configuration"
             }
           },
           {
@@ -156,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Secure Access, and Centralized Logging Configuration.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _Sidebar"
+              "title": "Outline of Secure Access, and Centralized Logging Configuration"
             }
           }
         ]
@@ -183,12 +198,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "552b34194d2d7a1d",
+  "active": "d4fa08dd0d417408",
   "lastOpenFiles": [
-    "Home.md",
-    "_Sidebar.md",
-    "Configure-Syslog-Forwarding-to-log01.md",
     "Time-Settings-and-Timestamp-Fidelity-in-System-Logs.md",
+    "Secure Access, and Centralized Logging Configuration.md",
+    "_Sidebar.md",
+    "Home.md",
+    "Configure-Syslog-Forwarding-to-log01.md",
     "VyOS-Tech-Journal-Entry.md"
   ]
 }
