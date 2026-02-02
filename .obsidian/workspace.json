@@ -13,20 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "641b9657e48976a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "_Sidebar.md",
                 "mode": "source",
                 "source": true
@@ -35,8 +21,7 @@
               "title": "_Sidebar"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -198,12 +183,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "641b9657e48976a9",
+  "active": "552b34194d2d7a1d",
   "lastOpenFiles": [
-    "Time-Settings-and-Timestamp-Fidelity-in-System-Logs.md",
-    "_Sidebar.md",
-    "VyOS-Tech-Journal-Entry.md",
     "Home.md",
-    "Configure-Syslog-Forwarding-to-log01.md"
+    "_Sidebar.md",
+    "Configure-Syslog-Forwarding-to-log01.md",
+    "Time-Settings-and-Timestamp-Fidelity-in-System-Logs.md",
+    "VyOS-Tech-Journal-Entry.md"
   ]
 }
