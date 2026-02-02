@@ -3,3 +3,4 @@
 ### [[VyOS-Tech-Journal-Entry]]
 # Week 2
 ### [[Time-Settings-and-Timestamp-Fidelity-in-System-Logs]]
+### [[Secure Access, and Centralized Logging Configuration]]
