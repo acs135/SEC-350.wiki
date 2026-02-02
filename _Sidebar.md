@@ -7,3 +7,4 @@
 # Week 3
 ### [[FW01 Week 3 Config]]
 ### [[FW01 MGMT Week 3 Config]]
+### [[Week 3 Network Diagram]]
