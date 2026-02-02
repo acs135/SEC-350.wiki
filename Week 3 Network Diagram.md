@@ -1,1 +1,1 @@
-[image]('./images/w3 network diagram.jpg')
+[image](./images/w3\ network\ diagram.jpg)
