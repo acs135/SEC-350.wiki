@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "_Sidebar"
             }
+          },
+          {
+            "id": "1c310c01ee97ab83",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -194,10 +205,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "caa9cb69f01c1db7",
+  "active": "9ecb298857637d4b",
   "lastOpenFiles": [
-    "FW01 MGMT Week 3 Config.md",
     "_Sidebar.md",
+    "FW01 MGMT Week 3 Config.md",
     "Configure Syslog Forwarding to log01.md",
     "FW01 Week 3 Config.md",
     "Secure Access, and Centralized Logging Configuration.md",
