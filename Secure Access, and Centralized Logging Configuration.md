@@ -2,7 +2,6 @@
 This journal entry documents authentication management and secure logging practices implemented during lab 2. It covers password management on VyOS, SSH key-based authentication, forwarding authentication (authpriv) events on Linux systems, enhanced rsyslog server/client configuration using drop-in files, and forwarding authentication events from VyOS to a remote syslog server. Reflections and difficulties encountered are included at the end.
 
 ---
-
 ## 1. Changing Passwords on VyOS
 
 Changing default or exposed passwords is critical, especially on firewall and edge devices.
@@ -22,7 +21,6 @@ Changes take effect immediately after committing.
 VyOS does not follow traditional Linux password tools (`passwd`). All authentication changes must be done through the VyOS configuration system and committed to persist across reboots.
 
 ---
-
 ## 2. SSH Key-Based Authentication (mgmt01 → web01 / log01)
 
 SSH key-based authentication improves security and eliminates password reuse.
@@ -45,7 +43,6 @@ Verify passwordless login:
 Once key-based authentication is enabled, failed-password events may no longer appear unless an invalid user is used. This matters when testing authentication logging.
 
 ---
-
 ## 3. Logging authpriv Messages on Linux Systems
 
 Authentication events are logged under the `authpriv` facility.
@@ -67,7 +64,6 @@ Restart rsyslog:
 This configuration must exist on the client (web01), not the log server. Misplacing this entry can create a logging loop that rapidly fills disk space.
 
 ---
-
 ## 4. rsyslog Drop-In Configuration on log01
 
 To avoid cluttering `/var/log/messages`, a custom drop-in configuration file is used.
@@ -97,9 +93,7 @@ From web01, generate a test log entry:
 Confirm logs appear under:
 
     /var/log/remote-syslog/<hostname>/
-
 ---
-
 ## 5. Forwarding Authentication Events from VyOS to log01
 
 VyOS supports remote syslog forwarding, including authentication messages.
@@ -123,7 +117,6 @@ Authentication events from fw01 should appear in the dynamically created remote 
 VyOS generates a high volume of authentication-related messages, many of which are low-value. These will likely need filtering or normalization at the SIEM level later.
 
 ---
-
 ## 6. Reflections and Difficulties
 
 - The risk of creating logging loops with rsyslog is very real and easy to trigger

@@ -15,7 +15,6 @@ Document the core VyOS commands used in this lab:
 - DNS forwarding for DMZ clients
 
 ---
-
 ## VyOS Workflow
 VyOS uses a commit-style config system. Changes are staged in config mode, then applied with commit, and made permanent with save.
 
@@ -34,7 +33,6 @@ Meaning:
 - `exit` = leave config mode
 
 ---
-
 ## Interface Mapping
 fw01 needs **three network adapters** mapped correctly:
 
@@ -43,7 +41,6 @@ fw01 needs **three network adapters** mapped correctly:
 - `eth2` → SEC350-LAN
 
 ---
-
 ## 1) Set Hostname
 Set the hostname so logs and prompts identify the host correctly (not `localhost`).
 
@@ -54,7 +51,6 @@ Set the hostname so logs and prompts identify the host correctly (not `localhost
     exit
 
 ---
-
 ## 2) Set Interface Descriptions
 Always label interfaces so `show interfaces` is readable.
 
@@ -71,7 +67,6 @@ Verify:
     show interfaces
 
 ---
-
 ## 3) Assign Interface IP Addresses (Static)
 Set interface addresses based on the IP Assignment Spreadsheet.
 
@@ -93,7 +88,6 @@ Notes:
 - DMZ is a **/29** (smaller than /24).
 
 ---
-
 ## 4) Default Gateway + DNS for fw01
 The lab sets both the default gateway and DNS server to the SEC350 gateway firewall:
 
@@ -115,7 +109,6 @@ Validation:
     ping google.com
 
 ---
-
 ## 5) NAT (Masquerade) — DMZ → WAN
 DMZ clients (web01/log01) cannot access the internet until fw01 translates DMZ source addresses outbound through WAN.
 
@@ -142,7 +135,6 @@ Expected behavior after NAT:
 - DNS hostname lookups may still fail until DNS forwarding is configured
 
 ---
-
 ## 6) DNS Forwarding (Allow DMZ Hostname Resolution)
 The lab requires fw01 to forward DNS requests coming from the DMZ interface so DMZ hosts can resolve names like `google.com`.
 
@@ -164,7 +156,6 @@ Expected result (from DMZ hosts like web01/log01):
 - `ping google.com` succeeds (DNS resolution now works)
 
 ---
-
 ## Useful “Show” Commands (Troubleshooting)
 These were the main commands used to validate configuration:
 
@@ -174,7 +165,6 @@ These were the main commands used to validate configuration:
     show nat source rules
 
 ---
-
 ## Final Outcome
 After completing the above steps, fw01 (VyOS) successfully provided:
 - routing between WAN / DMZ / LAN

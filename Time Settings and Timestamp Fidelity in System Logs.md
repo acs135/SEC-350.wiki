@@ -2,7 +2,6 @@
 Accurate timestamps in logs are critical for incident response, troubleshooting, and correlating events across multiple systems. When systems operate in different time zones or lack full timestamp precision (year, timezone offset, sub-second precision), building a reliable timeline becomes difficult. This journal documents how time settings and logging timestamps are handled on Xubuntu and Rocky Linux, and how logs can be enhanced to include higher-fidelity timestamp information.
 
 ---
-
 ## Why Timestamp Fidelity Matters
 - Logs often span multiple systems and networks (LAN, DMZ, WAN)
 - Syslog entries may omit:
@@ -14,7 +13,6 @@ Accurate timestamps in logs are critical for incident response, troubleshooting,
 Improving timestamp fidelity ensures logs can be reliably ingested into a SIEM or centralized log server and correlated across hosts.
 
 ---
-
 ## Xubuntu (Ubuntu-based Linux)
 
 ### Time Configuration
@@ -33,7 +31,6 @@ Verify NTP synchronization:
     timedatectl status
 
 ---
-
 ### Enhancing Log Timestamps on Xubuntu
 By default, rsyslog may use the traditional timestamp format, which omits the year and timezone offset.
 
@@ -57,7 +54,6 @@ Restart rsyslog to apply changes:
 After restarting, new log entries will include enhanced timestamp fidelity suitable for centralized logging and analysis.
 
 ---
-
 ## Rocky Linux (RHEL-based Linux)
 
 ### Time Configuration
@@ -77,7 +73,6 @@ Ensure chrony is enabled and running:
     sudo systemctl enable --now chronyd
 
 ---
-
 ### Enhancing Log Timestamps on Rocky Linux
 Rocky Linux uses rsyslog in a similar configuration to Ubuntu-based systems.
 
@@ -96,7 +91,6 @@ Restart rsyslog:
 After this change, Rocky Linux logs will include timezone-aware, year-inclusive timestamps.
 
 ---
-
 ## Best Practices Observed
 - Always synchronize system clocks using NTP (chrony or systemd-timesyncd)
 - Use consistent timezones across systems where possible
