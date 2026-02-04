@@ -196,14 +196,14 @@
   },
   "active": "caa9cb69f01c1db7",
   "lastOpenFiles": [
-    "Configure Syslog Forwarding to log01.md",
     "FW01 MGMT Week 3 Config.md",
+    "_Sidebar.md",
+    "Configure Syslog Forwarding to log01.md",
     "FW01 Week 3 Config.md",
     "Secure Access, and Centralized Logging Configuration.md",
     "Time Settings and Timestamp Fidelity in System Logs.md",
     "VyOS Tech Journal Entry.md",
     "Week 3 Network Diagram.md",
-    "Home.md",
-    "_Sidebar.md"
+    "Home.md"
   ]
 }
