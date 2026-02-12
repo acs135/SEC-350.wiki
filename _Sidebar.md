@@ -10,3 +10,4 @@
 ### [[Week 3 Network Diagram]]
 # Week 4
 ### [[Wazuh Deployment and Agent Installation]]
+### [[VyOS Routing, Firewalls, and Network Segmentation]]
