@@ -41,26 +41,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VyOS Routing, Firewalls, and Network Segmentation.md",
+                "file": "Week 3 Network Diagram.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "VyOS Routing, Firewalls, and Network Segmentation"
+              "title": "Week 3 Network Diagram"
             }
           },
           {
-            "id": "0af7b98ffc517c1a",
+            "id": "45b8cbac0e90cd14",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Port Forwarding and Jump Boxes.md",
+                "file": "Week 6 Network Diagram.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Port Forwarding and Jump Boxes"
+              "title": "Week 6 Network Diagram"
             }
           }
         ],
@@ -222,7 +222,7 @@
         "currentTab": 5
       },
       {
-        "id": "de47662fe51d5155",
+        "id": "6d1f5bcfb23396ed",
         "type": "tabs",
         "children": [
           {
@@ -257,20 +257,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0af7b98ffc517c1a",
+  "active": "45b8cbac0e90cd14",
   "lastOpenFiles": [
+    "Week 3 Network Diagram.md",
+    "Week 6 Network Diagram.md",
     "_Sidebar.md",
+    "images/w6-network-diagram.png",
+    "images/w3-network-diagram.jpg",
+    "images/Screenshot 2026-02-25 at 12.21.58 PM.png",
+    "Configure Syslog Forwarding to log01.md",
+    "Home.md",
     "Port Forwarding and Jump Boxes.md",
     "Secure Access, and Centralized Logging Configuration.md",
     "VyOS Routing, Firewalls, and Network Segmentation.md",
-    "Home.md",
     "Time Settings and Timestamp Fidelity in System Logs.md",
     "Wazuh Deployment and Agent Installation.md",
-    "Week 3 Network Diagram.md",
     "VyOS Tech Journal Entry.md",
     "FW01 Week 3 Config.md",
-    "FW01 MGMT Week 3 Config.md",
-    "images/w3-network-diagram.jpg",
-    "Configure Syslog Forwarding to log01.md"
+    "FW01 MGMT Week 3 Config.md"
   ]
 }
