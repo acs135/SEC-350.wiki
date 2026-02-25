@@ -11,3 +11,5 @@
 # Week 4
 ### [[Wazuh Deployment and Agent Installation]]
 ### [[VyOS Routing, Firewalls, and Network Segmentation]]
+# Week 6
+### [[Port Forwarding and Jump Boxes]]
