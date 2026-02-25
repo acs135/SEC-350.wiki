@@ -13,3 +13,4 @@
 ### [[VyOS Routing, Firewalls, and Network Segmentation]]
 # Week 6
 ### [[Port Forwarding and Jump Boxes]]
+### [[Week 6 Network Diagram]]
