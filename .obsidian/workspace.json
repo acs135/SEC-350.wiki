@@ -28,11 +28,11 @@
               "type": "webviewer",
               "state": {
                 "url": "https://chatgpt.com/c/697fe5eb-bdc4-838e-830e-72dc78862116",
-                "title": "Sec-350 tech journal",
+                "title": "ChatGPT",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Sec-350 tech journal"
+              "title": "ChatGPT"
             }
           },
           {
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -257,10 +257,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "45b8cbac0e90cd14",
+  "active": "8fa6a14410ed08b4",
   "lastOpenFiles": [
-    "_Sidebar.md",
     "Week 6 Network Diagram.md",
+    "_Sidebar.md",
     "Week 3 Network Diagram.md",
     "images/w6-network-diagram.png",
     "images/w3-network-diagram.jpg",
