@@ -14,3 +14,5 @@
 # Week 6
 ### [[Port Forwarding and Jump Boxes]]
 ### [[Week 6 Network Diagram]]
+# Week 10
+### [[Windows Logging, Active Directory, and Wazuh Integration]]
