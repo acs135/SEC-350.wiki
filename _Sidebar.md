@@ -17,3 +17,4 @@
 # Week 10
 ### [[Windows Logging, Active Directory, and Wazuh Integration]]
 # Week 11
+### [[Zeek Network Monitoring, Configuration, and Reflection]]
