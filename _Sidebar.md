@@ -18,3 +18,4 @@
 ### [[Windows Logging, Active Directory, and Wazuh Integration]]
 # Week 11
 ### [[Zeek Network Monitoring, Configuration, and Reflection]]
+### [[Week 11 Network Diagram]]
